@@ -12,7 +12,7 @@ In order to use the board, you will need to select it as the target for your ske
 
 Before you can upload your sketch, you need to tell the Arduino IDE to use the correct board definition file. From the Tools menu, select Board and then `ESP32S3 Dev Module` from the `esp32` dropdown list. Verify that the following settings are as shown below; this will ensure that the compiler will build a binary of the correct size, and that Serial over USB is enabled:
 
-[[img/arduino/board_selection_2.png]]
+[[img/arduino/board_selection.png]]
 
 You should now be able to upload your sketch. As a quick example, try this code, which flashes the onboard blue LED and prints a message to the serial console:
 
