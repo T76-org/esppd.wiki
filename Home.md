@@ -1,1 +1,28 @@
-Welcome to the esppd wiki!
+# ESPPD: Easy USB Power Delivery and ESP32‐S3 Breakout Board
+
+ESPPD is a convenient breakout board that combines a powerful ESP32-S3 computer-on-chip and the ability to interface with a [USB Power Delivery](https://en.wikipedia.org/wiki/USB_hardware#USB_Power_Delivery)-compatible power supply to request up to 20V at 3A (60W) of input power.
+
+## Features
+
+- Hacker-friendly design
+  - Plug-and-play compatibility with Arduino and PlatformIO
+  - Fits a standard breadboard, leaving a row of pins on each side for easy connectivity
+  - Makes all ESP32-S3 pins available
+  - 3.3V, VBUS (USB-PD input voltage), and GND pins on both sides
+- ESP32-S3-WROOM module
+  - Dual 240 MHz dual-core Tensilica LX7 CPU
+  - 2.4 GHz Wi-Fi (802.11n) and Bluetooth 5.0
+  - 8MB SPI flash
+  - 384 KB SRAM
+- USB-C PD 2.0 compatible controller
+  - Ability to request 5V, 9V, 12V, 15V, or 20V from a compatible supply
+  - Ability to request a fixed voltage using hardwired jumpers, or dynamically via code
+  - Ability to detect whether the requested voltage has actually been supplied (power-good signal)
+- Separate USB-C connectors for power and data
+  - Direct programming via USB; no UART required
+  - USB 2.0 data connection
+  - Support for USB host and client configuration
+  - Serial I/O via USB supported out of the box
+- Indicators
+  - Power LED (red)
+  - Software-controllable blue LED
