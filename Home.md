@@ -31,7 +31,7 @@ ESPPD is a convenient breakout board that combines a powerful ESP32-S3 computer-
 
 ESPPD is compatible with both Arduino and PlatformIO out of the box.
 
-- [Arduino IDE Quickstart](Arduino-IDE-Quickstart.md)
-- [PlatformIO Quickstart](PlatformIO-Quickstart.md)
+- [Arduino IDE Quickstart](Arduino-IDE-Quickstart)
+- [PlatformIO Quickstart](PlatformIO-Quickstart)
 
-Once you're up and running, you'll probably want to read more information about [interfacing with USB-PD devices](Interfacing-with-USB-PD-devices.md) as well as [serial communications over USB](Serial-communications-over-USB.md).
+Once you're up and running, you'll probably want to read more information about [interfacing with USB-PD devices](Interfacing-with-USB-PD-devices) as well as [serial communications over USB](Serial-communications-over-USB).
