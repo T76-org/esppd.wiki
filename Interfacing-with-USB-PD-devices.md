@@ -1,10 +1,10 @@
 ESPPD provides two distinct mechanisms for interfacing with a USB-PD power supply: You can either hardcode a voltage request into your sketch, or you can dynamically request a voltage at runtime. The former is simpler and leaves four additional pins available for I/O, but the latter is more flexible, since you can request different voltages based on specific conditions.
 
 > [!WARNING]
-> The PD voltage is available on the board at the `VBUS` pins. Please be careful when connecting anything to these pins, as they are directly connected to the power supply and can supply up to 20V!
+> The PD voltage is available on the board at the `VBUS` pins. Please be careful when connecting anything to these pins, as they are directly connected to the power supply and can supply up to 20V at 3A!
 
 > [!NOTE]
-> The USBPD board draws power to the ESP32 chipset from VBUS using a step-down buck converter designed to withstand any voltage from 5V to 20V without damage. However, make sure you do not connect any of the ESP32 pins to VBUS, as this *will* damage the ESP32!
+> The USBPD powers its internal circuitry using a step-down buck converter designed to withstand any voltage from 5V to 20V without overheating or damage. However, make sure you do not connect any of the ESP32 pins to VBUS, as this *will* damage the board!
 
 ## Hardcoded voltage requests
 
