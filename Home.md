@@ -34,4 +34,11 @@ ESPPD is compatible with both Arduino and PlatformIO out of the box.
 - [Arduino IDE Quickstart](Arduino-IDE-Quickstart)
 - [PlatformIO Quickstart](PlatformIO-Quickstart)
 
-Once you're up and running, you'll probably want to read more information about [interfacing with USB-PD devices](Interfacing-with-USB-PD-devices) as well as [serial communications over USB](Serial-communications-over-USB).
+## Further reading
+
+Once you're up and running, you'll probably want to read more information about one of these topics:
+
+- [Interfacing with USB-PD devices](Interfacing-with-USB-PD-devices)
+- [Serial communications over USB](Serial-communications-over-USB)
+- [Hardware overview](Hardware-overview)
+
