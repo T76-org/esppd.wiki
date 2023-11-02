@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pinout</title>
+    <style type="text/css">
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        line-height: 20.1px;
+      }
+
+      .flex-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: start;
+      }
+
+      .flex-table {
+        padding-top: 66px;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: end;
+      }
+
+      .flex-table-right {
+        align-items: start;
+      }
+
+      .pill {
+        color: #fff;
+        border-radius: 20px;
+        min-width: 30px;
+        display: inline-block;
+        text-align: center;
+        padding: 0px 10px;
+        margin: 2px 0;
+      }
+
+      .pin {
+        min-width: 15px;
+        background: #fff;
+        color: #000;
+        border: 1px solid #000;
+      }
+
+      .gnd {
+        background: #000;
+      }
+
+      .vplus {
+        background: #f00;
+      }
+
+      .gpio {
+        min-width: 50px;
+        background: #092;
+      }
+
+      .rtc {
+        min-width: 30px;
+        background: #55e;
+      }
+
+      .touch {
+        min-width: 70px;
+        background: #D2691E;
+      }
+
+      .adc {
+        background: #a020f0;
+      }
+
+      .strap {
+        background: #f77;
+      }
+
+    </style>
+</head>
+
+<body>
+
+  <div class="flex-container">
+
+    <div class="flex-table">
+      <div>
+        <span class="pill gnd">GND</span>
+        <span class="pill pin">1</span>
+      </div>
+      <div>
+        <span class="pill vplus">3V3</span>
+        <span class="pill pin">2</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_3</span>
+        <span class="pill touch">TOUCH4</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO4</span>
+        <span class="pill pin">3</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_4</span>
+        <span class="pill touch">TOUCH5</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO5</span>
+        <span class="pill pin">4</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_5</span>
+        <span class="pill touch">TOUCH6</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO6</span>
+        <span class="pill pin">5</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_6</span>
+        <span class="pill touch">TOUCH7</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO7</span>
+        <span class="pill pin">6</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_4</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO15</span>
+        <span class="pill pin">7</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_5</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO16</span>
+        <span class="pill pin">8</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_6</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO17</span>
+        <span class="pill pin">9</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_7</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO18</span>
+        <span class="pill pin">10</span>
+      </div>
+      <div>
+        <span class="pill vplus">3V3</span>
+        <span class="pill pin">11</span>
+      </div>
+      <div>
+        <span class="pill gnd">GND</span>
+        <span class="pill pin">12</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_7</span>
+        <span class="pill touch">TOUCH8</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO8</span>
+        <span class="pill pin">13</span>
+      </div>
+      <div>
+        <span class="pill strap">JTAG</span>
+        <span class="pill adc">ADC1_2</span>
+        <span class="pill touch">TOUCH3</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO3</span>
+        <span class="pill pin">14</span>
+      </div>
+      <div>
+        <span class="pill strap">LOG</span>
+        <span class="pill gpio">GPIO46</span>
+        <span class="pill pin">15</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_8</span>
+        <span class="pill touch">TOUCH9</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO9</span>
+        <span class="pill pin">16</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC1_9</span>
+        <span class="pill touch">TOUCH10</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO10</span>
+        <span class="pill pin">17</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_0</span>
+        <span class="pill touch">TOUCH11</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO11</span>
+        <span class="pill pin">18</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_1</span>
+        <span class="pill touch">TOUCH12</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO12</span>
+        <span class="pill pin">19</span>
+      </div>
+      <div>
+        <span class="pill adc">ADC2_2</span>
+        <span class="pill touch">TOUCH13</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill gpio">GPIO13</span>
+        <span class="pill pin">20</span>
+      </div>
+      <div>
+        <span class="pill vplus">VBUS</span>
+        <span class="pill pin">21</span>
+      </div>
+      <div>
+        <span class="pill gnd">GND</span>
+        <span class="pill pin">22</span>
+      </div>
+    </div>
+
+    <div class="">
+      <img src="img/front_view.png">
+    </div>
+
+    <div class="flex-table flex-table-right">
+      <div>
+        <span class="pill pin">44</span>
+        <span class="pill gnd">GND</span>
+      </div>
+      <div>
+        <span class="pill pin">43</span>
+        <span class="pill vplus">3V3</span>
+      </div>
+      <div>
+        <span class="pill pin">42</span>
+        <span class="pill gpio">GPIO1</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill touch">TOUCH1</span>
+      </div>
+      <div>
+        <span class="pill pin">41</span>
+        <span class="pill gpio">GPIO2</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill touch">TOUCH2</span>
+      </div>
+      <div>
+        <span class="pill pin">40</span>
+        <span class="pill gpio">GPIO43</span>
+      </div>
+      <div>
+        <span class="pill pin">39</span>
+        <span class="pill gpio">GPIO44</span>
+      </div>
+      <div>
+        <span class="pill pin">38</span>
+        <span class="pill gpio">GPIO42</span>
+      </div>
+      <div>
+        <span class="pill pin">37</span>
+        <span class="pill gpio">GPIO41</span>
+      </div>
+      <div>
+        <span class="pill pin">36</span>
+        <span class="pill gpio">GPIO40</span>
+      </div>
+      <div>
+        <span class="pill pin">35</span>
+        <span class="pill gpio">GPIO39</span>
+      </div>
+      <div>
+        <span class="pill pin">34</span>
+        <span class="pill gpio">GPIO38</span>
+      </div>
+      <div>
+        <span class="pill pin">33</span>
+        <span class="pill gnd">GND</span>
+      </div>
+      <div>
+        <span class="pill pin">32</span>
+        <span class="pill gpio">GPIO37</span>
+      </div>
+      <div>
+        <span class="pill pin">31</span>
+        <span class="pill gpio">GPIO36</span>
+      </div>
+      <div>
+        <span class="pill pin">30</span>
+        <span class="pill gpio">GPIO35</span>
+      </div>
+      <div>
+        <span class="pill pin">29</span>
+        <span class="pill gpio">GPIO45</span>
+        <span class="pill strap">VSPI</span>
+      </div>
+      <div>
+        <span class="pill pin">28</span>
+        <span class="pill gpio">GPIO48</span>
+      </div>
+      <div>
+        <span class="pill pin">27</span>
+        <span class="pill gpio">GPIO47</span>
+      </div>
+      <div>
+        <span class="pill pin">26</span>
+        <span class="pill gpio">GPIO21</span>
+        <span class="pill rtc">RTC</span>
+      </div>
+      <div>
+        <span class="pill pin">25</span>
+        <span class="pill gpio">GPIO14</span>
+        <span class="pill rtc">RTC</span>
+        <span class="pill touch">TOUCH14</span>
+        <span class="pill adc">ADC2_3</span>
+      </div>
+      <div>
+        <span class="pill pin">24</span>
+        <span class="pill vplus">VBUS</span>
+      </div>
+      <div>
+        <span class="pill pin">23</span>
+        <span class="pill gnd">GND</span>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

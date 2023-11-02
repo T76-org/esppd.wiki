@@ -42,3 +42,8 @@ Once you're up and running, you'll probably want to read more information about 
 - [Serial communications over USB](Serial-communications-over-USB)
 - [Hardware overview](Hardware-overview)
 
+## Pinout
+
+![[img/pinout.png]]
+
+
