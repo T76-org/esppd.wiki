@@ -12,7 +12,7 @@ In order to use the board, you will need to select it as the target for your ske
 
 [[img/arduino/board_selection.png]]
 
-> [!NOTE]
+> [!ALERT]
 > Please remember that the ESPPD requires *separate* power and data cables in order to work correctly. If you only connect the data cable, the board will not power on. If you only connect the power cable, the board will not be able to communicate with your computer.
 > If you cannot seem to upload your sketch or the board's power LED doesn't come on, double-check that you have connected both cables in the correct location. Accidentally inverting the two cables will not cause damage to the ESPPD, but it will prevent it from working correctly.
 
