@@ -44,6 +44,6 @@ Once you're up and running, you'll probably want to read more information about 
 
 ## Pinout
 
-![[img/pinout.png]]
+[[img/pinout.png]]
 
-
+For additional information on the features associated with each pin, you can consult [Espressif's ESP32-S3 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf).
