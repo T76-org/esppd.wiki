@@ -1,5 +1,6 @@
 # ESPPD — USB Power Delivery and ESP32‐S3 Breakout Board
 
+[[img/esppd_small.png]]
 
 ESPPD is a convenient breakout board that combines a powerful ESP32-S3 computer-on-chip and the ability to interface with a [USB Power Delivery](https://en.wikipedia.org/wiki/USB_hardware#USB_Power_Delivery)-compatible power supply to request up to 20V at 3A (60W) of input power.
 
@@ -48,3 +49,13 @@ Once you're up and running, you'll probably want to read more information about 
 [[img/pinout.png]]
 
 For additional information on the features associated with each pin, you can consult [Espressif's ESP32-S3 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf).
+
+## Support and troubleshooting
+
+Visit the [troubleshooting section](Troubleshooting) of the wiki for common issues and solutions.
+
+If you have any questions, comments, or suggestions, please [open an issue](https://github.com/T76-org/esppd/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) on GitHub.
+
+> [!NOTE]
+> Please do not use Github for customer support issues (e.g.: shipping, returns, and so forth). Instead, please [contact us](hello@t76.org) directly and we will be happy to help.
+

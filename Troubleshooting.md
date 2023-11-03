@@ -1,0 +1,36 @@
+If you have any questions, comments, or suggestions, please [open an issue](https://github.com/T76-org/esppd/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) on GitHub.
+
+> [!NOTE]
+> Please do not use Github for customer support issues (e.g.: shipping, returns, and so forth). Instead, please [contact us](hello@t76.org) directly and we will be happy to help.
+
+Here are some common problems and potential solutions:
+
+## The board does not power on
+
+- Make sure that you have connected a USB-C PD-compatible power supply to the board's `POWER` connector—that's the connector on the right side of the board. The ESPPD will not work without a dedicated power connector, even if the data cable is connected to a USB port that can supply power.
+- Ensure that your power supply is capable of supplying power.
+- If you have chosen a voltage other than 5V, make sure that the power supply is capable of supplying it, and that it does not fall back to turning itself off as a safety mechanism (this would be against the protocol, but you never know!).
+
+## Unable to upload code
+
+- Make sure that your data cable is connected to the DATA USB-C connector—that's the connector on the left side of the board.
+- Ensure that your data cable is capable of transferring data. Some USB-C cables are power-only and do not have the necessary wires to transfer data.
+- Ensure that your ESPPD shows up as a serial communication port in your operating system's device manager. We have tested the board on Windows 11 and macOS Ventura, but it should work on any operating system that supports USB-C PD and USB 2.0, although older operating systems may require a driver.
+- Make sure that you have selected the correct board in the Arduino IDE's settings, or, if you are using PlatformIO, make sure that you have selected the correct `upload_port` in your `platformio.ini` file.
+- The ESP32 may have crashed and become unresponsive. Try pressing and letting go the RESET button, or disonnect the board from power and reconnect it.
+- **You can force the board in bootloader mode by pressing RESET while holding the PRGM button, then letting go of PRGM.** This will help if you have somehow disabled the USB DFU bootloader.
+
+## Unable to use USB serial
+
+- Ensure that your data cable is connected to the DATA USB-C connector—that's the connector on the left side of the board.
+- Make sure that you have enabled the USB CDC interface. See [Serial communications over USB](Serial-communications-over-USB) for more information.
+- Ensure that you have initialized the Serial interface with `Serial.begin(baudrate)`
+- Make sure that the baud rate you're using in your code is the same as the one you're using in your serial monitor.
+
+## Unable to request a specific voltage
+
+- Make sure that the USB-C power supply you have connected to the board is compatible with USB-PD. Some USB-C power supplies are not compatible with USB-PD and will not work.
+- Make sure that you have configured the jumpers on the board correctly. See [Interfacing with USB-PD devices](Interfacing-with-USB-PD-devices) for more information.
+- It usually takes a little time for the power supply to negotiate the requested voltage. If you have configured the board to request a specific voltage, wait a few milliseconds (300 or so is a good starting point) before checking the power-good signal.
+- Not all USB-C power supplies are capable of supplying all voltages. Make sure that the power supply you are using is capable of supplying the voltage you are requesting. As a general rule of thumb, if a power supply works with some voltage but not other and you have checked your jumpers and code, it's probably the power supply's fault.
+
