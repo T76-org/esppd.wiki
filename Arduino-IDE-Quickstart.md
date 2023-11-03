@@ -1,8 +1,8 @@
-ESPPD works with the Arduino IDE out of the box; all you need to do is configure your sketch so that it uses the appropriate board configuration.
+ESPPD works with the Arduino IDE out of the box; all you need to do is set up your environment so that your sketch uses the appropriate board configuration.
 
 To start, create a new sketch by selecting `New Sketch` from the `File` menu.
 
-Next, make sure that the ESP32 boards are installed by going into the Boards Manager and searching for `ESP32`. You should see the `ESP32 by Espressif Systems` board package. Install the latest version.
+Next, make sure that the ESP32 board definitions are installed by going into the Boards Manager and searching for `ESP32`. You should see the `ESP32 by Espressif Systems` board package. Install the latest version.
 
 [[img/arduino/boards.png]]
 

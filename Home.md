@@ -2,32 +2,34 @@
 
 [[img/esppd_small.png]]
 
-ESPPD is a convenient breakout board that combines a powerful ESP32-S3 computer-on-chip and the ability to interface with a [USB Power Delivery](https://en.wikipedia.org/wiki/USB_hardware#USB_Power_Delivery)-compatible power supply to request up to 20V at 3A (60W) of input power.
+ESPPD is a convenient breakout board that gives a powerful ESP32-S3 computer-on-chip the ability to interface with a [USB Power Delivery](https://en.wikipedia.org/wiki/USB_hardware#USB_Power_Delivery)-compatible power supply to request up to 20V at 3A (60W) of input power.
 
 ## Features
 
-- Hacker-friendly design
+- **Hacker-friendly design**
   - Plug-and-play compatibility with Arduino and PlatformIO
   - Fits a standard breadboard, leaving a row of pins on each side for easy connectivity
-  - Makes all ESP32-S3 pins available
+  - Most ESP32-S3 pins available at the headers
   - 3.3V, VBUS (USB-PD input voltage), and GND pins on both sides
-- ESP32-S3-WROOM module
+- **ESP32-S3-WROOM-1 module**
   - Dual 240 MHz dual-core Tensilica LX7 CPU
   - 2.4 GHz Wi-Fi (802.11n) and Bluetooth 5.0
   - 8MB SPI flash
   - 384 KB SRAM
-- USB-C PD 2.0 compatible controller
+- **USB-C PD 2.0 compatible controller**
   - Ability to request 5V, 9V, 12V, 15V, or 20V from a compatible supply
   - Ability to request a fixed voltage using hardwired jumpers, or dynamically via code
   - Ability to detect whether the requested voltage has actually been supplied (power-good signal)
-- Separate USB-C connectors for power and data
+- **Separate USB-C connectors for power and data**
   - Direct programming via USB; no UART required
   - USB 2.0 data connection
   - Support for USB host and client configuration
   - Serial I/O via USB supported out of the box
-- Indicators
+- **Indicators**
   - Power LED (red)
   - Software-controllable blue LED
+
+The ESPPD and related software are open source and released under the MIT license. You are free to incorporate the design into your own applications without the need to pay royalties or share your modifications.
 
 ## Getting started
 
@@ -57,5 +59,5 @@ Visit the [troubleshooting section](Troubleshooting) of the wiki for common issu
 If you have any questions, comments, or suggestions, please [open an issue](https://github.com/T76-org/esppd/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) on GitHub.
 
 > [!NOTE]
-> Please do not use Github for customer support issues (e.g.: shipping, returns, and so forth). Instead, please [contact us](hello@t76.org) directly and we will be happy to help.
+> For privacy reasons, please do not use Github for customer support issues (e.g.: shipping, returns, and so forth). Instead, please [contact us](hello@t76.org) directly and we will be happy to help.
 

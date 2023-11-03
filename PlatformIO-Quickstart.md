@@ -6,7 +6,7 @@ Once you have installed the extension, you can create a new project by selecting
 
 [[img/platformio/new_project.png]]
 
-You can now select the `Espressif ESP32-S3-DevKitC-1-N8` board from the list of boards. While ESPPD is compatible with both Arduino and Espidf, we're going to choose the former for our test.
+You can now select the `Espressif ESP32-S3-DevKitC-1-N8` board from the list of boards. While ESPPD is compatible with both Arduino and Esp-idf, we're going to choose the former for our test.
 
 Before uploading your program, you will probably also to add `-DARDUINO_USB_CDC_ON_BOOT=1` to your `platformio.ini` file in order to enable Serial over USB. This will allow you to use the `Serial` object in your code:
 
@@ -21,7 +21,7 @@ build_flags =
 
 ## Connecting to the board
 
-If the ESPPD is properly connected to your computer, it will appear as a TTY device; on UNIX and macOS, this will be something like `/dev/tty.usbmodem113301`, while on Windows it will be something like `COM3`. You do not need to worry about this detail, however, as PlatformIO will automatically detect the correct port as long as you don't have multiple serial devices attached to your computer. 
+If the ESPPD is properly connected to your computer, it will appear as a TTY device; on UNIX and macOS, this will be something like `/dev/tty.usbmodem113301`, while on Windows it will be something like `COM3`. PlatformIO will automatically detect the correct port as long as you don't have multiple serial devices attached to your computer. 
 
 If you do, you can add `upload_port=XXXX` (where `XXXX` is the name of your device) to your `platformio.ini` file to force PlatformIO to use the correct port. In this case, you will probably also want to add `monitor_port=XXXX` to your `platformio.ini` file so that you can use the serial monitor.
 
