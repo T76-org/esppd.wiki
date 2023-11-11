@@ -4,6 +4,10 @@
 
 ESPPD is a convenient breakout board that gives a powerful ESP32-S3 computer-on-chip the ability to interface with a [USB Power Delivery](https://en.wikipedia.org/wiki/USB_hardware#USB_Power_Delivery)-compatible power supply to request up to 20V at 3A (60W) of input power.
 
+Fully assembled and tested ESPPDs are available from our [Tindie store](https://www.tindie.com/products/t76/esppd-easy-usb-c-power-delivery-for-esp32-s3/). 
+
+<a href="https://www.tindie.com/stores/t76/?ref=offsite_badges&utm_source=sellers_d2c01a14&utm_medium=badges&utm_campaign=badge_small"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-smalls.png" alt="I sell on Tindie" width="200" height="55"></a>
+
 ## Features
 
 - **Hacker-friendly design**
